@@ -1,7 +1,7 @@
 # Just some github todo's
+purejs
 
 
-## forks todo
 - Bitcoin-Address-Utility
 - bitcoinjs-lib
 - coinbin
@@ -12,3 +12,6 @@
 - WalletGenerator.net
 - My-Wallet-V3-Frontend
 - iancoleman-bip39
+
+
+- pollard,rho,kangaroo,bsgs,dlp,rsa,secp256k1
